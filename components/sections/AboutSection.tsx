@@ -5,10 +5,10 @@ const AboutSection: React.FC = () => {
   return (
     <section id="about" className="relative isolate overflow-hidden py-24 md:py-32 px-6 print:py-12">
       <div className="absolute inset-0 -z-10" aria-hidden="true">
-        <img src="/pictures/about-backdrop.webp" alt="" className="w-full h-full object-cover object-center" loading="lazy" />
-        <div className="absolute inset-0 bg-slate-900/60"></div>
-        <div className="absolute inset-0 bg-gradient-to-r from-slate-900/90 via-slate-900/50 to-slate-900/30"></div>
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-slate-900/60"></div>
+        <img src="/pictures/about-backdrop.webp" alt="" className="w-full h-full object-cover object-[50%_100%]" loading="lazy" />
+        <div className="absolute inset-0 bg-slate-900/40"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-slate-900/80 via-slate-900/50 to-slate-900/30"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-slate-900/60"></div>
       </div>
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row gap-12 md:gap-16 items-center">
         <div className="w-full md:w-1/2 space-y-8">
