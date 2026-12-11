@@ -39,9 +39,9 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
 
   return (
     <>
-    <section id="events" className="relative isolate flex flex-col overflow-hidden border-t border-white/10 bg-slate-950 xl:aspect-video print:bg-slate-900 print:border-slate-800">
+    <section id="events" className="relative isolate flex flex-col overflow-hidden border-t border-white/10 bg-slate-950 xl:aspect-[3/2] print:bg-slate-900 print:border-slate-800">
       <div className="relative order-2 xl:absolute xl:inset-0 xl:-z-10 print:hidden" aria-hidden="true">
-        <img src="/pictures/archive-backdrop.webp" alt="" className="w-full aspect-video xl:h-full object-contain object-center" loading="lazy" />
+        <img src="/pictures/archive-rehearsal-backdrop.webp" alt="" className="w-full aspect-[3/2] xl:h-full object-contain object-center" loading="lazy" />
         <div className="absolute inset-0 bg-slate-950/25"></div>
         <div className="absolute inset-0 bg-gradient-to-b from-slate-950/60 via-transparent to-slate-950/20"></div>
       </div>
@@ -65,7 +65,7 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
               <button 
                 key={`reel-${i}`}
                 onClick={() => onOpenModal(perf.reelId!)}
-                className="group relative h-48 sm:h-56 overflow-hidden rounded-xl bg-gradient-to-br from-pastel-pink/20 to-pastel-blue/20 border border-white/10 hover:border-pastel-pink/50 transition-all duration-300 cursor-pointer"
+                className="group relative aspect-[4/5] overflow-hidden rounded-xl bg-gradient-to-br from-pastel-pink/20 to-pastel-blue/20 border border-white/10 hover:border-pastel-pink/50 transition-all duration-300 cursor-pointer"
               >
                 {/* Cover Art Image */}
                 {coverArt && (
