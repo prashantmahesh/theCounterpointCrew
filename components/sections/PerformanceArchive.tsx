@@ -39,14 +39,14 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
 
   return (
     <>
-    <section id="events" className="relative isolate overflow-hidden border-t border-white/10 bg-slate-950 pt-10 pb-12 md:pb-64 px-6 print:bg-slate-900 print:border-slate-800">
-      <div className="absolute inset-0 -z-10 print:hidden" aria-hidden="true">
-        <img src="/pictures/archive-backdrop.webp" alt="" className="h-full w-full object-cover object-center" loading="lazy" />
-        <div className="absolute inset-0 bg-slate-950/50"></div>
-        <div className="absolute inset-0 bg-gradient-to-b from-slate-950/50 via-transparent to-slate-950/70"></div>
+    <section id="events" className="relative isolate flex flex-col overflow-hidden border-t border-white/10 bg-slate-950 xl:aspect-video print:bg-slate-900 print:border-slate-800">
+      <div className="relative order-2 xl:absolute xl:inset-0 xl:-z-10 print:hidden" aria-hidden="true">
+        <img src="/pictures/archive-backdrop.webp" alt="" className="w-full aspect-video xl:h-full object-contain object-center" loading="lazy" />
+        <div className="absolute inset-0 bg-slate-950/25"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-slate-950/60 via-transparent to-slate-950/20"></div>
       </div>
-      <div className="max-w-7xl mx-auto">
-        <div className="flex flex-wrap justify-between items-end gap-6 mb-8">
+      <div className="order-1 w-full max-w-7xl mx-auto px-6 pt-8 pb-6">
+        <div className="flex flex-wrap justify-between items-end gap-6 mb-5">
           <div>
             <h3 className="text-2xl font-serif font-bold mb-2 print:text-white">Performance Archive</h3>
             <p className="text-slate-300 text-sm">Watch our Instagram reels</p>
@@ -54,7 +54,7 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
 
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6 xl:absolute xl:inset-x-6 xl:top-1/2 xl:-translate-y-1/2 xl:max-w-7xl xl:mx-auto">
           {/* Instagram Reel Cards */}
           {performances && performances.length > 0 && performances.map((perf, i) => {
             if (!perf.reelId) return null;
@@ -65,7 +65,7 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
               <button 
                 key={`reel-${i}`}
                 onClick={() => onOpenModal(perf.reelId!)}
-                className="group relative aspect-[2/1] overflow-hidden rounded-xl bg-gradient-to-br from-pastel-pink/20 to-pastel-blue/20 border border-white/10 hover:border-pastel-pink/50 transition-all duration-300 cursor-pointer"
+                className="group relative h-48 sm:h-56 overflow-hidden rounded-xl bg-gradient-to-br from-pastel-pink/20 to-pastel-blue/20 border border-white/10 hover:border-pastel-pink/50 transition-all duration-300 cursor-pointer"
               >
                 {/* Cover Art Image */}
                 {coverArt && (
@@ -78,12 +78,12 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
                 )}
                 <div className="absolute inset-0 bg-slate-800/50"></div>
                 <div className="relative h-full flex flex-col items-center justify-center p-4 text-center z-10">
-                  <div className="w-9 h-9 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 flex items-center justify-center mb-3 group-hover:scale-110 group-hover:bg-pastel-pink transition-all duration-300">
-                    <Play size={17} fill="white" className="ml-1 text-white" />
+                  <div className="w-14 h-14 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 flex items-center justify-center mb-3 group-hover:scale-110 group-hover:bg-pastel-pink transition-all duration-300">
+                    <Play size={25} fill="white" className="ml-1 text-white" />
                   </div>
-                  <h4 className="text-base font-serif font-bold text-white">{perf.title}</h4>
-                  <p className="sr-only">{perf.description}</p>
-                  <span className="sr-only">Watch on Instagram</span>
+                  <h4 className="text-lg font-serif font-bold text-white mb-2">{perf.title}</h4>
+                  <p className="hidden sm:block text-xs text-slate-300 mb-3">{perf.description}</p>
+                  <span className="text-[10px] text-pastel-pink font-bold uppercase tracking-widest">Watch on Instagram</span>
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
               </button>
