@@ -8,6 +8,7 @@ import FounderSection from './sections/FounderSection';
 import TeamSection from './sections/TeamSection';
 import Gallery from './sections/Gallery';
 import FeaturedPerformance from './sections/FeaturedPerformance';
+import SonyVizhaHighlight from './sections/SonyVizhaHighlight';
 import PerformanceArchive from './sections/PerformanceArchive';
 import Footer from './sections/Footer';
 import InstagramModal from './sections/InstagramModal';
@@ -47,6 +48,7 @@ const TemplateCinematic: React.FC<Props> = ({ data }) => {
         upcomingShows={data.upcomingShows}
         onOpenModal={openModal}
       />
+      <SonyVizhaHighlight />
       <FounderSection />
       <TeamSection />
       <Gallery />
