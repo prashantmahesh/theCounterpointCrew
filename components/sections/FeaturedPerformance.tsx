@@ -18,7 +18,7 @@ const FeaturedPerformance: React.FC<FeaturedPerformanceProps> = ({ performance, 
           disabled={!performance.reelId}
         >
           <div className="absolute -inset-1 bg-gradient-to-r from-pastel-pink to-pastel-blue rounded-2xl blur opacity-20 group-hover:opacity-40 transition-opacity duration-1000 print:hidden"></div>
-          <div className="relative aspect-video bg-slate-800 rounded-2xl overflow-hidden border border-white/10 shadow-2xl print:border-slate-700">
+          <div className="relative aspect-[9/16] max-w-sm mx-auto bg-slate-800 rounded-2xl overflow-hidden border border-white/10 shadow-2xl print:border-slate-700">
             <img src={performance.imageSrc ?? '/reel/santhoshakke.jpeg'} alt={performance.imageAlt} className="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
             <div className="absolute inset-0 flex items-center justify-center print:hidden">
               <div className="w-20 h-20 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center border border-white/20 group-hover:scale-110 group-hover:bg-white group-hover:text-black transition-all duration-300">
