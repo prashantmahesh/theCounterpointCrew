@@ -38,6 +38,7 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
   };
 
   return (
+    <>
     <section id="events" className="relative isolate overflow-hidden border-t border-white/10 bg-slate-950 pt-10 pb-12 md:pb-64 px-6 print:bg-slate-900 print:border-slate-800">
       <div className="absolute inset-0 -z-10 print:hidden" aria-hidden="true">
         <img src="/pictures/archive-backdrop.webp" alt="" className="h-full w-full object-cover object-center" loading="lazy" />
@@ -50,12 +51,7 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
             <h3 className="text-2xl font-serif font-bold mb-2 print:text-white">Performance Archive</h3>
             <p className="text-slate-300 text-sm">Watch our Instagram reels</p>
           </div>
-          <aside className="max-w-md text-sm text-slate-200">
-            <h4 className="flex items-center gap-2 text-white font-semibold mb-1"><Calendar size={16} className="text-pastel-blue" />Upcoming Shows</h4>
-            {upcoming.length === 0 ? <p>No shows on the calendar just yet, but stay tuned for our next performance!</p> : upcoming.map(show => (
-              <p key={show.title + show.date} className="mt-2">{show.date}, {show.title}{show.ticketLink && <a href={show.ticketLink} target="_blank" rel="noopener noreferrer" className="text-pastel-pink ml-2 underline">Book tickets</a>}</p>
-            ))}
-          </aside>
+
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -95,8 +91,13 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
           })}
           
         </div>
+
+      </div>
+    </section>
+    <section aria-label="Show calendar" className="bg-slate-950 border-t border-white/10 px-6 py-8">
+      <div className="max-w-7xl mx-auto">
         {pastShows.length > 0 && (
-          <div className="mt-10 pt-6 border-t border-white/10">
+          <div className="">
             <h4 className="text-sm font-serif font-bold text-slate-300 mb-4 uppercase tracking-wider">Past Independent Shows</h4>
             <ul className="flex flex-wrap gap-x-8 gap-y-4">
               {pastShows.map((show, i) => (
@@ -108,8 +109,15 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
             </ul>
           </div>
         )}
+          <aside className="mt-6 text-sm text-slate-200">
+            <h4 className="flex items-center gap-2 text-white font-semibold mb-1"><Calendar size={16} className="text-pastel-blue" />Upcoming Shows</h4>
+            {upcoming.length === 0 ? <p>No shows on the calendar just yet, but stay tuned for our next performance!</p> : upcoming.map(show => (
+              <p key={show.title + show.date} className="mt-2">{show.date}, {show.title}{show.ticketLink && <a href={show.ticketLink} target="_blank" rel="noopener noreferrer" className="text-pastel-pink ml-2 underline">Book tickets</a>}</p>
+            ))}
+          </aside>
       </div>
     </section>
+    </>
   );
 };
 
