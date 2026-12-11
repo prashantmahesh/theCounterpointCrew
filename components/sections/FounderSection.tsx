@@ -5,7 +5,7 @@ const FounderSection: React.FC = () => {
   return (
     <section id="founder" className="relative isolate overflow-hidden py-20 px-6 print:py-12">
       <div className="absolute inset-0 -z-10" aria-hidden="true">
-        <img src="/pictures/founder-backdrop.webp" alt="" className="w-full h-full object-cover object-center" loading="lazy" />
+        <img src="/pictures/founder-backdrop.webp" alt="" className="w-full h-full object-cover object-[60%_50%]" loading="lazy" />
         <div className="absolute inset-0 bg-slate-900/30"></div>
         <div className="absolute inset-0 bg-gradient-to-r from-slate-900/80 via-slate-900/45 to-slate-900/20"></div>
         <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-slate-900/50"></div>
