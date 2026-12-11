@@ -39,9 +39,9 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
 
   return (
     <>
-    <section id="events" className="relative isolate flex flex-col overflow-hidden border-t border-white/10 bg-slate-950 xl:aspect-[3/2] print:bg-slate-900 print:border-slate-800">
-      <div className="relative order-2 xl:absolute xl:inset-0 xl:-z-10 print:hidden" aria-hidden="true">
-        <img src="/pictures/archive-bandstand-backdrop.webp" alt="" className="w-full aspect-[3/2] xl:h-full object-contain object-center" loading="lazy" />
+    <section id="events" className="relative isolate flex flex-col overflow-hidden border-t border-white/10 bg-slate-950  print:bg-slate-900 print:border-slate-800">
+      <div className="absolute inset-0 -z-10 print:hidden" aria-hidden="true">
+        <img src="/pictures/archive-bandstand-backdrop.webp" alt="" className="w-full h-full object-cover object-center" loading="lazy" />
         <div className="absolute inset-0 bg-slate-950/60"></div>
         <div className="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-transparent to-slate-950/50"></div>
       </div>
@@ -54,7 +54,7 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
 
         </div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6 xl:absolute xl:inset-x-6 xl:top-1/2 xl:-translate-y-1/2 xl:max-w-7xl xl:mx-auto">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6">
           {/* Instagram Reel Cards */}
           {performances && performances.length > 0 && performances.map((perf, i) => {
             if (!perf.reelId) return null;
@@ -92,9 +92,7 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
           
         </div>
 
-      </div>
-    </section>
-    <section aria-label="Show calendar" className="bg-slate-950 border-t border-white/10 px-6 py-8">
+    <div aria-label="Show calendar" className="mt-6 rounded-xl bg-slate-950/85 border border-white/10 px-6 py-6">
       <div className="max-w-7xl mx-auto">
         {pastShows.length > 0 && (
           <div className="">
@@ -116,7 +114,10 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
             ))}
           </aside>
       </div>
+    </div>
+      </div>
     </section>
+
     </>
   );
 };
