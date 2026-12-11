@@ -47,6 +47,7 @@ const TemplateCinematic: React.FC<Props> = ({ data }) => {
       />
       <SonyVizhaHighlight />
       <FilmCollaborations />
+      <NewsFeatures />
       <PerformanceArchive 
         performances={data.pastPerformances} 
         upcomingShows={data.upcomingShows}
@@ -54,7 +55,6 @@ const TemplateCinematic: React.FC<Props> = ({ data }) => {
       />
       <TeamSection />
       <Gallery />
-      <NewsFeatures />
       <FounderSection />
       <Footer groupName={data.groupName} />
       
