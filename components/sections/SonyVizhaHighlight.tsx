@@ -17,6 +17,7 @@ const SonyVizhaHighlight: React.FC = () => {
   }, []);
 
   useEffect(() => {
+    if (video.current) video.current.playbackRate = 0.75;
     if (playing) {
       video.current?.play().catch(() => setPlaying(false));
     } else {
@@ -27,7 +28,7 @@ const SonyVizhaHighlight: React.FC = () => {
   return (
     <section id="sony-vizha" aria-labelledby="sony-vizha-title" className="relative isolate overflow-hidden px-6 py-24 md:py-32">
       <div className="absolute inset-0 -z-10" aria-hidden="true">
-        <video ref={video} muted loop playsInline preload="metadata" poster={photos[0]} className="h-full w-full object-cover object-center">
+        <video ref={video} muted loop playsInline preload="metadata" poster={photos[0]} className="h-full w-full object-cover object-[60%_50%]">
           <source src="/highlights/sony-vizha.mp4" type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-slate-900/40"></div>
