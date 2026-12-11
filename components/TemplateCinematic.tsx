@@ -43,13 +43,13 @@ const TemplateCinematic: React.FC<Props> = ({ data }) => {
         performance={data.featuredPerformance ?? data.pastPerformances[0]} 
         onOpenModal={openModal} 
       />
+      <SonyVizhaHighlight />
+      <FounderSection />
       <PerformanceArchive 
         performances={data.pastPerformances} 
         upcomingShows={data.upcomingShows}
         onOpenModal={openModal}
       />
-      <SonyVizhaHighlight />
-      <FounderSection />
       <TeamSection />
       <Gallery />
       <Footer groupName={data.groupName} />

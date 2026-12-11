@@ -33,28 +33,32 @@ const staticData: AcapellaData = {
   },
   pastPerformances: [
     {
-      title: "Santhoshakke",
-      description: "A timeless Ilaiyaraaja classic from Geetha that every Kannadiga resonates to.",
-      imageAlt: "Silhouette of a singer performing at sunset",
-      reelId: "DVLGXYhEcj9"
+      "title": "Antha Maina",
+      "description": "The Counterpoint Crew brings a choral twist to Antha Maina.",
+      "imageAlt": "Antha Maina Instagram reel cover",
+      "imageSrc": "/reel/antha-maina.jpg",
+      "reelId": "DX1OT36PYAZ"
     },
     {
-      title: "Sangathil",
-      description: "Unspoken emotions, love expressed through melody and silence.",
-      imageAlt: "Group performing in an autumn park with falling leaves",
-      reelId: "DOOcP1kkWX2"
+      "title": "Santhoshakke",
+      "description": "A timeless Ilaiyaraaja classic from Geetha that every Kannadiga resonates to.",
+      "imageAlt": "Santhoshakke Instagram reel cover",
+      "imageSrc": "/reel/santhoshakke.jpeg",
+      "reelId": "DVLGXYhEcj9"
     },
     {
-      title: "Meri Maa",
-      description: "A child's gratitude, comfort, unconditional love, emotional refuge.",
-      imageAlt: "Stage lit with neon pink and blue lights",
-      reelId: "DOEMVW2Abqg"
+      "title": "Jana Gana Mana",
+      "description": "Our voices come together for India's national anthem.",
+      "imageAlt": "Jana Gana Mana Instagram reel cover",
+      "imageSrc": "/reel/jana-gana-mana.jpg",
+      "reelId": "DcB9a3AzJaD"
     },
     {
-      title: "Ave Maria",
-      description: "A sacred prayer seeking grace, peace, and divine protection.",
-      imageAlt: "Dimly lit jazz club setting with microphones",
-      reelId: "DSr78LAEStZ"
+      "title": "Locus Iste",
+      "description": "A choral performance of Locus Iste by The Counterpoint Crew.",
+      "imageAlt": "Locus Iste Instagram reel cover",
+      "imageSrc": "/reel/locus-iste.jpg",
+      "reelId": "DcvQ-zqPjZ0"
     }
   ]
 };

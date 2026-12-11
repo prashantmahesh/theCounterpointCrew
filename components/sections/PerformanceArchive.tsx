@@ -5,6 +5,7 @@ interface Performance {
   title: string;
   description: string;
   imageAlt: string;
+  imageSrc?: string;
   reelId?: string;
 }
 
@@ -46,24 +47,24 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {/* Instagram Reel Cards */}
           {performances && performances.length > 0 && performances.map((perf, i) => {
             if (!perf.reelId) return null;
             
-            const coverArt = coverArtMap[perf.title] || null;
+            const coverArt = perf.imageSrc || coverArtMap[perf.title] || null;
             
             return (
               <button 
                 key={`reel-${i}`}
                 onClick={() => onOpenModal(perf.reelId!)}
-                className="group relative aspect-[3/4] overflow-hidden rounded-xl bg-gradient-to-br from-pastel-pink/20 to-pastel-blue/20 border border-white/10 hover:border-pastel-pink/50 transition-all duration-300 cursor-pointer"
+                className="group relative aspect-[9/16] overflow-hidden rounded-xl bg-gradient-to-br from-pastel-pink/20 to-pastel-blue/20 border border-white/10 hover:border-pastel-pink/50 transition-all duration-300 cursor-pointer"
               >
                 {/* Cover Art Image */}
                 {coverArt && (
                   <img 
                     src={coverArt} 
-                    alt={perf.title}
+                    alt={perf.imageAlt}
                     className="absolute inset-0 w-full h-full object-cover"
                     loading="lazy"
                   />
