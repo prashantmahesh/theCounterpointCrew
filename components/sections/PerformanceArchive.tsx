@@ -38,7 +38,7 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
   };
 
   return (
-    <section id="events" className="relative isolate overflow-hidden border-t border-white/10 bg-slate-950 py-16 px-6 print:bg-slate-900 print:border-slate-800">
+    <section id="events" className="relative isolate overflow-hidden border-t border-white/10 bg-slate-950 pt-10 pb-12 md:pb-64 px-6 print:bg-slate-900 print:border-slate-800">
       <div className="absolute inset-0 -z-10 print:hidden" aria-hidden="true">
         <img src="/pictures/archive-backdrop.webp" alt="" className="h-full w-full object-cover object-center" loading="lazy" />
         <div className="absolute inset-0 bg-slate-950/50"></div>
@@ -69,7 +69,7 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
               <button 
                 key={`reel-${i}`}
                 onClick={() => onOpenModal(perf.reelId!)}
-                className="group relative aspect-[2/3] overflow-hidden rounded-xl bg-gradient-to-br from-pastel-pink/20 to-pastel-blue/20 border border-white/10 hover:border-pastel-pink/50 transition-all duration-300 cursor-pointer"
+                className="group relative aspect-[4/3] overflow-hidden rounded-xl bg-gradient-to-br from-pastel-pink/20 to-pastel-blue/20 border border-white/10 hover:border-pastel-pink/50 transition-all duration-300 cursor-pointer"
               >
                 {/* Cover Art Image */}
                 {coverArt && (
@@ -81,12 +81,12 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
                   />
                 )}
                 <div className="absolute inset-0 bg-slate-800/50"></div>
-                <div className="relative h-full flex flex-col items-center justify-center p-6 text-center z-10">
-                  <div className="w-16 h-16 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 flex items-center justify-center mb-4 group-hover:scale-110 group-hover:bg-pastel-pink transition-all duration-300">
-                    <Play size={32} fill="white" className="ml-1 text-white" />
+                <div className="relative h-full flex flex-col items-center justify-center p-4 text-center z-10">
+                  <div className="w-12 h-12 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 flex items-center justify-center mb-3 group-hover:scale-110 group-hover:bg-pastel-pink transition-all duration-300">
+                    <Play size={22} fill="white" className="ml-1 text-white" />
                   </div>
-                  <h4 className="text-xl font-serif font-bold text-white mb-3">{perf.title}</h4>
-                  <p className="text-sm text-slate-300 mb-4">{perf.description}</p>
+                  <h4 className="text-lg font-serif font-bold text-white mb-2">{perf.title}</h4>
+                  <p className="text-xs text-slate-300 mb-3">{perf.description}</p>
                   <span className="text-xs text-pastel-pink font-bold uppercase tracking-widest">Watch on Instagram</span>
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
