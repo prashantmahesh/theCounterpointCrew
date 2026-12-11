@@ -24,6 +24,13 @@ const staticData: AcapellaData = {
       past: true
     }
   ],
+  featuredPerformance: {
+    title: "Seeta Kalyanam",
+    description: "Celebrating Lord Rama's homecoming through a choral arrangement of Seeta Kalyanam, captured live at Alliance Française, Bengaluru. Arranged by Kavitha Ramesh.",
+    imageAlt: "The Counterpoint Crew performing live at Alliance Française, Bengaluru",
+    imageSrc: "/pictures/about-ensemble.webp",
+    reelId: "DfWc1UEPcba"
+  },
   pastPerformances: [
     {
       title: "Santhoshakke",

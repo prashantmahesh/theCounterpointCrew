@@ -39,7 +39,7 @@ const TemplateCinematic: React.FC<Props> = ({ data }) => {
       <TickerTape shows={data.upcomingShows.filter((show) => !show.past)} />
       <AboutSection />
       <FeaturedPerformance 
-        performance={data.pastPerformances[0]} 
+        performance={data.featuredPerformance ?? data.pastPerformances[0]} 
         onOpenModal={openModal} 
       />
       <PerformanceArchive 

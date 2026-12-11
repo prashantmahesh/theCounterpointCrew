@@ -12,6 +12,7 @@ export interface Performance {
   title: string;
   description: string;
   imageAlt: string;
+  imageSrc?: string;
   reelId?: string;
 }
 
@@ -20,5 +21,6 @@ export interface AcapellaData {
   tagline: string;
   about: string;
   upcomingShows: Show[];
+  featuredPerformance?: Performance;
   pastPerformances: Performance[];
 }
