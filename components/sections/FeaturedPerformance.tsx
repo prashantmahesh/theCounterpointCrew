@@ -10,8 +10,14 @@ interface FeaturedPerformanceProps {
 
 const FeaturedPerformance: React.FC<FeaturedPerformanceProps> = ({ performance, onOpenModal }) => {
   return (
-    <section className="py-32 px-6 max-w-7xl mx-auto print:py-12">
-      <div className="flex flex-col md:flex-row gap-16 items-center">
+    <section className="relative isolate overflow-hidden py-32 px-6 print:py-12">
+      <div className="absolute inset-0 -z-10" aria-hidden="true">
+        <img src="/pictures/featured-backdrop.webp" alt="" className="w-full h-full object-cover object-[50%_65%]" loading="lazy" />
+        <div className="absolute inset-0 bg-slate-900/60"></div>
+        <div className="absolute inset-0 bg-gradient-to-l from-slate-900/90 via-slate-900/50 to-slate-900/30"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-slate-900/60"></div>
+      </div>
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row gap-16 items-center">
         <button 
           onClick={() => performance.reelId && onOpenModal(performance.reelId)}
           className="w-full md:w-1/2 relative group cursor-pointer"
@@ -41,7 +47,7 @@ const FeaturedPerformance: React.FC<FeaturedPerformanceProps> = ({ performance, 
           <h2 className="text-4xl md:text-5xl font-serif font-bold leading-tight print:text-white">
             {performance.title}
           </h2>
-          <p className="text-slate-400 leading-relaxed text-lg print:text-slate-300">
+          <p className="text-slate-200 leading-relaxed text-lg print:text-slate-300">
             {performance.description}
           </p>
         </div>
