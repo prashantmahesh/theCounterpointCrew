@@ -36,7 +36,7 @@ const TemplateCinematic: React.FC<Props> = ({ data }) => {
     <div className="min-h-screen bg-slate-900 text-slate-100 font-sans selection:bg-pink-500 selection:text-white print:bg-slate-900 print:text-white">
       <Navigation />
       <Hero about={data.about} />
-      <TickerTape shows={data.upcomingShows} />
+      <TickerTape shows={data.upcomingShows.filter((show) => !show.past)} />
       <AboutSection />
       <FeaturedPerformance 
         performance={data.pastPerformances[0]} 
