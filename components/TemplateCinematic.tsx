@@ -44,7 +44,6 @@ const TemplateCinematic: React.FC<Props> = ({ data }) => {
         onOpenModal={openModal} 
       />
       <SonyVizhaHighlight />
-      <FounderSection />
       <PerformanceArchive 
         performances={data.pastPerformances} 
         upcomingShows={data.upcomingShows}
@@ -52,6 +51,7 @@ const TemplateCinematic: React.FC<Props> = ({ data }) => {
       />
       <TeamSection />
       <Gallery />
+      <FounderSection />
       <Footer groupName={data.groupName} />
       
       {modalOpen && selectedReel && (

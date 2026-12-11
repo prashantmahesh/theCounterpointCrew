@@ -132,7 +132,7 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
             </div>
             {pastShows.length > 0 && (
               <div className="mt-8 pt-6 border-t border-white/5">
-                <h4 className="text-sm font-serif font-bold text-slate-500 mb-4 uppercase tracking-wider">Past Shows</h4>
+                <h4 className="text-sm font-serif font-bold text-slate-500 mb-4 uppercase tracking-wider">Past Independent Shows</h4>
                 <ul className="space-y-4">
                   {pastShows.map((show, i) => (
                     <li key={i} className="border-l-2 border-white/5 pl-4 py-1">
