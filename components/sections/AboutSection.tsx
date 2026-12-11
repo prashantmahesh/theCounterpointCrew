@@ -27,7 +27,7 @@ const AboutSection: React.FC = () => {
         <div className="w-full md:w-1/2 relative group">
           <div className="absolute -inset-1 bg-gradient-to-r from-pastel-pink to-pastel-blue rounded-2xl blur opacity-20 group-hover:opacity-40 transition-opacity duration-1000 print:hidden"></div>
           <div className="relative aspect-[3/2] bg-slate-800 rounded-2xl overflow-hidden border border-white/10 shadow-2xl print:border-slate-700">
-            <img src="/pictures/about-ensemble.webp" alt="The Counterpoint Crew performing on stage with their conductor" className="w-full h-full object-cover opacity-100 group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
+            <img src="/pictures/e257b30c-a931-4a56-b00b-357a47cae59d_rw_1920.jpg" alt="The Counterpoint Crew with their conductor speaking to the audience" className="w-full h-full object-cover opacity-100 group-hover:scale-105 transition-transform duration-700" loading="lazy"/>
           </div>
         </div>
       </div>
