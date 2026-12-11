@@ -9,6 +9,7 @@ const films = [
   { title: 'Hosajeevana', language: 'Kannada', credit: 'Background score', poster: 'hosajeevana' },
   { title: 'Laxmi Putra', language: 'Kannada', credit: 'Background score', poster: 'laxmi-putra' },
   { title: 'Radha Rukmini Krishna', language: 'Kannada', credit: 'Background score · Radhaikum Kannanukum song', poster: 'rukmini-radha-krishna' },
+  { title: 'XY (Maayavan Universe)', language: 'Tamil', credit: 'Background score', poster: 'xy' },
 ];
 
 const FilmCollaborations: React.FC = () => {
@@ -28,7 +29,7 @@ const FilmCollaborations: React.FC = () => {
           <div className="max-w-2xl">
             <p className="text-pastel-pink text-xs font-bold uppercase tracking-widest mb-3">Our voices on screen</p>
             <h2 id="film-collaborations-title" className="text-3xl md:text-4xl font-serif font-bold mb-4">Film Collaborations</h2>
-            <p className="text-slate-300 leading-relaxed">Beyond the concert stage, The Counterpoint Crew brings its collective voice to cinema. From atmospheric background scores to songs of celebration, our choral textures have contributed to stories across Kannada, Telugu and international film projects.</p>
+            <p className="text-slate-300 leading-relaxed">Beyond the concert stage, The Counterpoint Crew brings its collective voice to cinema. From atmospheric background scores to songs of celebration, our choral textures have contributed to stories across Kannada, Telugu, Tamil and international film projects.</p>
           </div>
           <div className="flex gap-3">
             <button type="button" aria-label="Previous film" onClick={() => move(-1)} className="p-3 rounded-full border border-white/20 hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white"><ChevronLeft size={20} /></button>
