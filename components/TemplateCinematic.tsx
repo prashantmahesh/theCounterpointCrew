@@ -9,7 +9,9 @@ import TeamSection from './sections/TeamSection';
 import Gallery from './sections/Gallery';
 import FeaturedPerformance from './sections/FeaturedPerformance';
 import SonyVizhaHighlight from './sections/SonyVizhaHighlight';
+import FilmCollaborations from './sections/FilmCollaborations';
 import PerformanceArchive from './sections/PerformanceArchive';
+import NewsFeatures from './sections/NewsFeatures';
 import Footer from './sections/Footer';
 import InstagramModal from './sections/InstagramModal';
 
@@ -44,6 +46,7 @@ const TemplateCinematic: React.FC<Props> = ({ data }) => {
         onOpenModal={openModal} 
       />
       <SonyVizhaHighlight />
+      <FilmCollaborations />
       <PerformanceArchive 
         performances={data.pastPerformances} 
         upcomingShows={data.upcomingShows}
@@ -51,6 +54,7 @@ const TemplateCinematic: React.FC<Props> = ({ data }) => {
       />
       <TeamSection />
       <Gallery />
+      <NewsFeatures />
       <FounderSection />
       <Footer groupName={data.groupName} />
       
