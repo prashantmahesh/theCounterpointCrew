@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
-const photos = [1, 2, 6, 7].map(index => `/highlights/sony-vizha-${index}.webp`);
+const photos = [1, 2, 6, 7, 8].map(index => `/highlights/sony-vizha-${index}.webp`);
 
 const SonyVizhaHighlight: React.FC = () => {
   const [photo, setPhoto] = useState(0);

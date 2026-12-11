@@ -5,11 +5,11 @@ const films = [
   { title: 'Kantara', language: 'Kannada', credit: 'Background score', poster: 'kantara' },
   { title: 'Vrushakarma', language: 'Telugu', credit: 'Teaser background score', poster: 'vrushakarma' },
   { title: 'Melody of Mercy', language: 'Hollywood film', credit: 'Background score', poster: 'melody-of-mercy' },
+  { title: 'Mayavan', language: 'Tamil', credit: 'Background score', poster: 'xy' },
   { title: 'Premada Oorali', language: 'Kannada', credit: 'Background score · The Celebration song', poster: 'premada-oorali' },
   { title: 'Hosajeevana', language: 'Kannada', credit: 'Background score', poster: 'hosajeevana' },
   { title: 'Laxmi Putra', language: 'Kannada', credit: 'Background score', poster: 'laxmi-putra' },
   { title: 'Radha Rukmini Krishna', language: 'Kannada', credit: 'Background score · Radhaikum Kannanukum song', poster: 'rukmini-radha-krishna' },
-  { title: 'XY (Maayavan Universe)', language: 'Tamil', credit: 'Background score', poster: 'xy' },
 ];
 
 const FilmCollaborations: React.FC = () => {

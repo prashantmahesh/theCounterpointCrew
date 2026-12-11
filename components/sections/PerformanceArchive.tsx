@@ -38,14 +38,19 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
   };
 
   return (
-    <section id="events" className="border-t border-white/10 bg-slate-950 py-20 px-6 print:bg-slate-900 print:border-slate-800">
+    <section id="events" className="relative isolate overflow-hidden border-t border-white/10 bg-slate-950 py-20 px-6 print:bg-slate-900 print:border-slate-800">
+      <div className="absolute inset-0 -z-10 print:hidden" aria-hidden="true">
+        <img src="/pictures/archive-backdrop.webp" alt="" className="h-full w-full object-cover object-center" loading="lazy" />
+        <div className="absolute inset-0 bg-slate-950/75"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-transparent to-slate-950/90"></div>
+      </div>
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-wrap justify-between items-end gap-6 mb-8">
           <div>
             <h3 className="text-2xl font-serif font-bold mb-2 print:text-white">Performance Archive</h3>
-            <p className="text-slate-500 text-sm">Watch our Instagram reels</p>
+            <p className="text-slate-300 text-sm">Watch our Instagram reels</p>
           </div>
-          <aside className="max-w-md text-sm text-slate-400">
+          <aside className="max-w-md text-sm text-slate-200">
             <h4 className="flex items-center gap-2 text-white font-semibold mb-1"><Calendar size={16} className="text-pastel-blue" />Upcoming Shows</h4>
             {upcoming.length === 0 ? <p>No shows on the calendar just yet, but stay tuned for our next performance!</p> : upcoming.map(show => (
               <p key={show.title + show.date} className="mt-2">{show.date}, {show.title}{show.ticketLink && <a href={show.ticketLink} target="_blank" rel="noopener noreferrer" className="text-pastel-pink ml-2 underline">Book tickets</a>}</p>
@@ -96,7 +101,7 @@ const PerformanceArchive: React.FC<PerformanceArchiveProps> = ({ performances, u
             <ul className="flex flex-wrap gap-x-8 gap-y-4">
               {pastShows.map((show, i) => (
                 <li key={i} className="border-l-2 border-white/10 pl-3">
-                  <div className="text-xs text-slate-500">{show.date}</div>
+                  <div className="text-xs text-slate-300">{show.date}</div>
                   <div className="text-sm text-slate-300">{show.title}</div>
                 </li>
               ))}
