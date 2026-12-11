@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
-const photos = Array.from({ length: 7 }, (_, index) => `/highlights/sony-vizha-${index + 1}.webp`);
+const photos = [1, 2, 6, 7].map(index => `/highlights/sony-vizha-${index}.webp`);
 
 const SonyVizhaHighlight: React.FC = () => {
   const [photo, setPhoto] = useState(0);
@@ -18,7 +18,7 @@ const SonyVizhaHighlight: React.FC = () => {
           <p className="text-xs font-bold uppercase tracking-widest text-pastel-pink">On Stage</p>
           <h2 id="sony-vizha-title" className="text-4xl md:text-5xl font-serif font-bold leading-tight">A moment to remember</h2>
           <p className="text-xl text-white font-medium">Sony Vizha Launch</p>
-          <p className="text-lg leading-relaxed text-slate-200">The Counterpoint Crew shared the stage with A. R. Rahman and the Sunshine Orchestra at the launch of Sony Vizha.</p>
+          <p className="text-lg leading-relaxed text-slate-200">The Counterpoint Crew had the opportunity to share the stage with A. R. Rahman alongside the Sunshine Orchestra for the launch of Sony Vizha. A special milestone in our musical journey, the performance brought our voices together with the rich sound of a live orchestra, an experience we will always cherish.</p>
 
         </div>
         <div className="w-full md:w-1/2" role="region" aria-label="Sony Vizha launch photos" aria-roledescription="carousel">
