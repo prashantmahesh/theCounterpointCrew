@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, Instagram /*, Phone */ } from 'lucide-react';
+import { Mail, Instagram, MessageCircle /*, Phone */ } from 'lucide-react';
 
 interface FooterProps {
   groupName: string;
@@ -33,6 +33,16 @@ const Footer: React.FC<FooterProps> = ({ groupName }) => {
             </a>
             */}
           </div>
+
+          <a
+            href="https://chat.whatsapp.com/HaWmNc4gVHM81bM6mjTrKD"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 mt-6 px-6 py-4 rounded-full bg-white/5 hover:bg-white/10 hover:text-green-300 transition-all border border-white/10 group"
+          >
+            <MessageCircle size={20} aria-hidden="true" className="shrink-0 text-green-300 group-hover:scale-110 transition-transform" />
+            <span className="font-medium">Join our WhatsApp community to know more</span>
+          </a>
         </div>
         
         <div className="pt-20 border-t border-white/10 space-y-4">
